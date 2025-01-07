@@ -6,7 +6,7 @@
 /*   By: nbougrin <nbougrin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/12/26 04:49:29 by nbougrin          #+#    #+#             */
-/*   Updated: 2025/01/07 14:59:14 by nbougrin         ###   ########.fr       */
+/*   Updated: 2025/01/07 15:54:23 by nbougrin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -95,7 +95,7 @@ int main(int ac, char **av)
 	int i = 1;
 	int j = 0;
 	char **new;
-	// t_list *head = NULL;
+	t_list *head = NULL;
 	char *str = malloc(sizeof(char));
 	if(ac > 1)
 	{
@@ -128,24 +128,23 @@ int main(int ac, char **av)
 		}
 		i = 0;
 		// int list = 0;
-	// 	while (new[i])
-	// 	{
-	// 	int *vo = malloc(sizeof(int));
-    // 	*vo = ft_astoi(new[i]);
-    //     t_list *test = ft_lstnew(vo);
-    //     ft_lstadd_back(&head,test);
-    //     i++;
-	// 		list++;
-	// 	}
-	// }
-	//  t_list *new = head;
-    // while (new)
-    // {
-    //     printf("%i\n",new->content == );
-    //     new = new->next;
-    // }
+		while (new[i])
+		{
+		int *vo = malloc(sizeof(int));
+    	*vo = ft_astoi(new[i]);
+        t_list *test = ft_lstnew(vo);
+        ft_lstadd_back(&head,test);
+        i++;
+			// list++;
+		}
+	}
+	 t_list *news = head;
+    while (news)
+    {
+        printf("%i ",*(int *)news->content);
+        news = news->next;
+    }
     
     // ft_lstclear(&new, ft_del);
 		return(0);	
 	}
-}
