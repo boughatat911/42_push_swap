@@ -6,7 +6,7 @@
 /*   By: nbougrin <nbougrin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/12/26 04:49:29 by nbougrin          #+#    #+#             */
-/*   Updated: 2025/01/13 10:33:17 by nbougrin         ###   ########.fr       */
+/*   Updated: 2025/01/13 13:27:15 by nbougrin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ void	print_node(t_list *head)
 	t_list *news = head;
 	while (news)
 	{
-		printf("%d\n", news->content);
+		printf("%d ", news->content);
 		news = news->next;
 	}
 }

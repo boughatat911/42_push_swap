@@ -6,7 +6,7 @@
 /*   By: nbougrin <nbougrin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/12/26 04:49:25 by nbougrin          #+#    #+#             */
-/*   Updated: 2025/01/13 10:34:30 by nbougrin         ###   ########.fr       */
+/*   Updated: 2025/01/13 16:21:16 by nbougrin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,7 @@
 # include <stdio.h>
 # include <string.h>
 # include <unistd.h>
+// #include "LIBFT_me/libft.h"
 // #include "track_leaks.h"
 #define false 0
 #define true 1
@@ -25,12 +26,14 @@
 typedef struct s_list
 {
 	int				content;
+	
 	struct s_list	*next;
 }					t_list;
 
 char	**ft_split(char const *s, char c);
 t_list	*ft_lstlast(t_list *lst);
 t_list	*ft_lstnew(int content);
+void	ft_lstadd_front(t_list **lst, t_list *new);
 void	ft_lstadd_back(t_list **lst, t_list *new);
 void	ft_lstclear(t_list **lst);
 void	ft_free2darray(char **array);
