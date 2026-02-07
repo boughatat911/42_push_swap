@@ -42,7 +42,7 @@ Push Swap uses two stacks (A and B) to sort integers. You are only allowed to us
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/42_push_swap.git
+git clone https://github.com/boughatat911/42_push_swap.git
 cd 42_push_swap
 make
 ```
