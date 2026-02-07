@@ -99,4 +99,4 @@ Or provide operations via stdin:
 
 ## Author
 
-[nbougrin](https://github.com/nbougrin) — 42 School
+[nbougrin](https://profile.intra.42.fr/users/nbougrin) — 42 School
